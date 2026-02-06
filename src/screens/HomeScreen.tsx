@@ -77,7 +77,6 @@ const HomeScreen = ({ navigation }: any) => {
         showsVerticalScrollIndicator={false}
       />
 
-      {/* Bottom Buttons with better spacing */}
       <View style={styles.bottomBar}>
         <View style={styles.buttonWrapper}>
           <Button title="Manage Menu" onPress={() => navigation.navigate('AddMenu')} color={colors.primary} />
